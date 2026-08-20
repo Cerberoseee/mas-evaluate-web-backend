@@ -1,0 +1,8 @@
+fastapi<1.0,>=0.111
+uvicorn[standard]<1.0,>=0.30
+pydantic-settings<3.0,>=2.3
+mas-evaluate-pipeline
+
+[dev]
+pytest>=8.0
+httpx>=0.27

@@ -1,0 +1,74 @@
+{
+  "id": "20260814T215530232985Z_c0071e04",
+  "runtime": "centralized",
+  "prompt": "Build a CLI Todo App with JSON storage",
+  "status": "success",
+  "parent_run_id": null,
+  "created_at": "2026-08-14T21:55:30.232985+00:00",
+  "started_at": "2026-08-15T04:12:17.319000+07:00",
+  "finished_at": "2026-08-15T04:29:08.815000+07:00",
+  "job_id": null,
+  "return_code": null,
+  "session_name": "session_20260814T211216Z.log",
+  "usage": {
+    "prompt_tokens": 455505,
+    "completion_tokens": 48455,
+    "total_tokens": 503960,
+    "llm_calls": 58,
+    "autogen_calls": 45,
+    "engineer_calls": 13,
+    "elapsed_seconds": 1011.496,
+    "average_latency_seconds": 9.865,
+    "last_latency_seconds": 6.064,
+    "started_at": "2026-08-15T04:12:17.319000+07:00",
+    "finished_at": "2026-08-15T04:29:08.815000+07:00"
+  },
+  "changes": {
+    "available": true,
+    "source": "working_tree",
+    "files": [
+      {
+        "path": "cli_todo_app/__pycache__/__init__.cpython-313.pyc",
+        "previous_path": null,
+        "status": "deleted",
+        "additions": 0,
+        "deletions": 0
+      },
+      {
+        "path": "src/cli_todo_app/__pycache__/storage.cpython-313.pyc",
+        "previous_path": null,
+        "status": "deleted",
+        "additions": 0,
+        "deletions": 0
+      },
+      {
+        "path": "tests/__pycache__/test_cli.cpython-313-pytest-9.1.1.pyc",
+        "previous_path": null,
+        "status": "deleted",
+        "additions": 0,
+        "deletions": 0
+      },
+      {
+        "path": "tests/__pycache__/test_storage.cpython-313-pytest-9.1.1.pyc",
+        "previous_path": null,
+        "status": "deleted",
+        "additions": 0,
+        "deletions": 0
+      }
+    ],
+    "file_count": 4,
+    "additions": 0,
+    "deletions": 0,
+    "truncated": false,
+    "commit": {
+      "sha": "8b772af50ce0b0648affaf6f851745f3c3ff0adc",
+      "subject": "fix: expose package modules at repo root for pytest; update ticket T-20260814-002",
+      "author": "Cerberoseee",
+      "authored_at": "2026-08-15T04:16:33+07:00"
+    },
+    "message": null
+  },
+  "data_size_bytes": 81350,
+  "error": null,
+  "imported_from_session": "session_20260814T211216Z.log"
+}

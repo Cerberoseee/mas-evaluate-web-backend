@@ -1,0 +1,17 @@
+{
+  "id": "20260814T214032337833Z_25ca630d",
+  "runtime": "centralized",
+  "prompt": "Build a CLI Todo App with JSON storage",
+  "status": "failed",
+  "parent_run_id": null,
+  "created_at": "2026-08-14T21:40:32.337833+00:00",
+  "started_at": null,
+  "finished_at": "2026-08-14T21:40:32.364009+00:00",
+  "job_id": null,
+  "return_code": null,
+  "session_name": "session_20260814T214032337833Z_25ca630d.log",
+  "usage": null,
+  "changes": null,
+  "data_size_bytes": 81350,
+  "error": "Unable to start runtime: FakeRuntimeManager.start() got an unexpected keyword argument 'env'"
+}
