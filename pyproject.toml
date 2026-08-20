@@ -1,0 +1,28 @@
+[project]
+name = "mas-evaluate-web-backend"
+version = "0.1.0"
+description = "Read/orchestration API that demonstrates mas-evaluate-script: reads its run/report artifacts and drives its CLI as a subprocess."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.111,<1.0",
+    "uvicorn[standard]>=0.30,<1.0",
+    "pydantic-settings>=2.3,<3.0",
+    "mas-evaluate-pipeline",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[tool.uv.sources]
+mas-evaluate-pipeline = { path = "../mas-evaluate-script", editable = true }
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
